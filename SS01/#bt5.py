@@ -6,12 +6,12 @@ def main():
     print("  Vui lòng đọc kỹ hướng dẫn và nhập thông tin chính xác.")
     print("=========================================================\n")
 
-    raw_name = input("✍️  Bước 1: Nhập Họ và Tên (Ví dụ: NGUYEN VAN A): ")
-    raw_id = input("✍️  Bước 2: Nhập Mã bệnh nhân (Ví dụ: BN1024, BA9901): ")
-    raw_temp = input("✍️  Bước 3: Nhập Nhiệt độ cơ thể (Ví dụ: 36.5 hoặc 37.2): ")
-    raw_heart = input("✍️  Bước 4: Nhập Nhịp tim hiện tại (Ví dụ: 80 hoặc 95): ")
-    raw_weight = input("✍️  Bước 5: Nhập Cân nặng của bạn (Ví dụ: 55.4 hoặc 68.0): ")
-    raw_dept = input("✍️  Bước 6: Nhập Khoa muốn khám (Ví dụ: Khoa Noi, Khoa Nhi): ")
+    raw_name = input("  Bước 1: Nhập Họ và Tên (Ví dụ: NGUYEN VAN A): ")
+    raw_id = input("  Bước 2: Nhập Mã bệnh nhân (Ví dụ: BN1024, BA9901): ")
+    raw_temp = input("  Bước 3: Nhập Nhiệt độ cơ thể (Ví dụ: 36.5 hoặc 37.2): ")
+    raw_heart = input("  Bước 4: Nhập Nhịp tim hiện tại (Ví dụ: 80 hoặc 95): ")
+    raw_weight = input("  Bước 5: Nhập Cân nặng của bạn (Ví dụ: 55.4 hoặc 68.0): ")
+    raw_dept = input("  Bước 6: Nhập Khoa muốn khám (Ví dụ: Khoa Noi, Khoa Nhi): ")
 
     patient_name = raw_name.strip().upper()
     patient_id = raw_id.strip().upper()
